@@ -13,8 +13,9 @@ This will turn the fast 100ms flushes on.  It will also remember it and be persi
 /fast_combat_log status
 Provides the status of the log flushing tool.
 
-The latest version of the dll is located here.  You only need the dxgi.dll for this to work.
-[https://github.com/pug01-gamedev/SWTOR_fast_combat_log/releases/tag/v1.1.0.232](https://github.com/pug01-gamedev/SWTOR_fast_combat_log/releases/tag/v1.1.0.232)
+You only need the dxgi.dll for this to work.  But an MSI installer is included to place the dxgi.dll in the game folder. 
+These files can be located in the release section to the right of this page. 
+
 
 The UI is built on the ImGUI, and 11 fonts are included. 
 This built-in performance meter: /perf
